@@ -64,6 +64,7 @@
     <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.3 7.5 9.5 4.4-1.2 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></symbol>
     <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4.5" y="10.5" width="15" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></symbol>
     <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 3.5v17l14-8.5z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9.2 4.8 2.8-4.8 2.8z"/></symbol>
     <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
     <symbol id="i-x" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9z"/></symbol>
@@ -86,6 +87,7 @@
         <div class="navbar-links">
           <a href="#features" data-i18n="nav.features">Fitur</a>
           <a href="#preview" data-i18n="nav.preview">Tampilan</a>
+          <a href="#tutorial" data-i18n="nav.tutorial">Tutorial</a>
           <a href="#pricing" data-i18n="nav.pricing">Harga</a>
           <a href="#demo" data-i18n="nav.demo">Demo</a>
           <a href="#contact" data-i18n="nav.contact">Kontak</a>
@@ -333,6 +335,117 @@
             <p data-i18n="f6.text">Semua fitur berjalan secara lokal di perangkat Anda tanpa ketergantungan internet. Peta, perhitungan,
               pengukuran, dan laporan semua berfungsi di area tanpa jangkauan seluler.</p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TUTORIAL VIDEOS (YouTube player loads only when a video is played; see main.js) -->
+    <section class="section" id="tutorial">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="tut.eyebrow">Video Tutorial</span>
+          <h2 class="section-title" data-i18n="tut.title">Belajar PITWISE <span class="accent-text">lewat video</span></h2>
+          <p class="section-subtitle" data-i18n="tut.sub">Panduan singkat dari channel YouTube PITWISE, mulai dari impor peta pertama
+            sampai cetak layout GeoPDF.</p>
+        </div>
+        <div class="video-group reveal">
+          <h3 class="video-group-title" data-i18n="tut.group.app">Cara pakai aplikasi</h3>
+          <ul class="video-grid">
+          <li class="video-card">
+            <a class="video-link" href="https://www.youtube.com/watch?v=SaS8FfaHIf8" data-video="SaS8FfaHIf8"
+              target="_blank" rel="noopener noreferrer">
+              <span class="video-media">
+                <img src="https://i.ytimg.com/vi/SaS8FfaHIf8/hqdefault.jpg" srcset="https://i.ytimg.com/vi/SaS8FfaHIf8/hqdefault.jpg 480w, https://i.ytimg.com/vi/SaS8FfaHIf8/sddefault.jpg 640w"
+                  sizes="(max-width: 640px) 82vw, (max-width: 900px) 46vw, 380px" alt="" loading="lazy" width="480" height="360">
+                <span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span>
+                <span class="video-duration">2:48</span>
+              </span>
+              <h4 class="video-title" data-i18n="tut.v1">Tutorial PitWise</h4>
+            </a>
+          </li>
+          <li class="video-card">
+            <a class="video-link" href="https://www.youtube.com/watch?v=wB7UpIzdnIc" data-video="wB7UpIzdnIc"
+              target="_blank" rel="noopener noreferrer">
+              <span class="video-media">
+                <img src="https://i.ytimg.com/vi/wB7UpIzdnIc/hqdefault.jpg" srcset="https://i.ytimg.com/vi/wB7UpIzdnIc/hqdefault.jpg 480w, https://i.ytimg.com/vi/wB7UpIzdnIc/sddefault.jpg 640w"
+                  sizes="(max-width: 640px) 82vw, (max-width: 900px) 46vw, 380px" alt="" loading="lazy" width="480" height="360">
+                <span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span>
+                <span class="video-duration">6:07</span>
+              </span>
+              <h4 class="video-title" data-i18n="tut.v2">Cara impor peta PDF + semua alat di peta (plot, ukur, GPS)</h4>
+            </a>
+          </li>
+          <li class="video-card">
+            <a class="video-link" href="https://www.youtube.com/watch?v=4beJR0oR3tw" data-video="4beJR0oR3tw"
+              target="_blank" rel="noopener noreferrer">
+              <span class="video-media">
+                <img src="https://i.ytimg.com/vi/4beJR0oR3tw/hqdefault.jpg" srcset="https://i.ytimg.com/vi/4beJR0oR3tw/hqdefault.jpg 480w, https://i.ytimg.com/vi/4beJR0oR3tw/sddefault.jpg 640w"
+                  sizes="(max-width: 640px) 82vw, (max-width: 900px) 46vw, 380px" alt="" loading="lazy" width="480" height="360">
+                <span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span>
+                <span class="video-duration">4:11</span>
+              </span>
+              <h4 class="video-title" data-i18n="tut.v3">Buka GeoTIFF, ortofoto drone &amp; DEM (kontur, volume, timpa TIF)</h4>
+            </a>
+          </li>
+          <li class="video-card">
+            <a class="video-link" href="https://www.youtube.com/watch?v=qxeYuYhcky4" data-video="qxeYuYhcky4"
+              target="_blank" rel="noopener noreferrer">
+              <span class="video-media">
+                <img src="https://i.ytimg.com/vi/qxeYuYhcky4/hqdefault.jpg" srcset="https://i.ytimg.com/vi/qxeYuYhcky4/hqdefault.jpg 480w, https://i.ytimg.com/vi/qxeYuYhcky4/sddefault.jpg 640w"
+                  sizes="(max-width: 640px) 82vw, (max-width: 900px) 46vw, 380px" alt="" loading="lazy" width="480" height="360">
+                <span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span>
+                <span class="video-duration">4:09</span>
+              </span>
+              <h4 class="video-title" data-i18n="tut.v4">Data total station langsung jadi peta (SDR, RAW, STR, CSV + stakeout)</h4>
+            </a>
+          </li>
+          <li class="video-card">
+            <a class="video-link" href="https://www.youtube.com/watch?v=BpzFDMiktWc" data-video="BpzFDMiktWc"
+              target="_blank" rel="noopener noreferrer">
+              <span class="video-media">
+                <img src="https://i.ytimg.com/vi/BpzFDMiktWc/hqdefault.jpg" srcset="https://i.ytimg.com/vi/BpzFDMiktWc/hqdefault.jpg 480w, https://i.ytimg.com/vi/BpzFDMiktWc/sddefault.jpg 640w"
+                  sizes="(max-width: 640px) 82vw, (max-width: 900px) 46vw, 380px" alt="" loading="lazy" width="480" height="360">
+                <span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span>
+                <span class="video-duration">2:26</span>
+              </span>
+              <h4 class="video-title" data-i18n="tut.v5">Cetak peta jadi layout GeoPDF (kop perusahaan, grid UTM, legenda)</h4>
+            </a>
+          </li>
+          </ul>
+        </div>
+        <div class="video-group reveal">
+          <h3 class="video-group-title" data-i18n="tut.group.mining">Belajar tambang</h3>
+          <ul class="video-grid">
+          <li class="video-card">
+            <a class="video-link" href="https://www.youtube.com/watch?v=inu9wyUhTQ0" data-video="inu9wyUhTQ0"
+              target="_blank" rel="noopener noreferrer">
+              <span class="video-media">
+                <img src="https://i.ytimg.com/vi/inu9wyUhTQ0/hqdefault.jpg" srcset="https://i.ytimg.com/vi/inu9wyUhTQ0/hqdefault.jpg 480w, https://i.ytimg.com/vi/inu9wyUhTQ0/sddefault.jpg 640w"
+                  sizes="(max-width: 640px) 82vw, (max-width: 900px) 46vw, 380px" alt="" loading="lazy" width="480" height="360">
+                <span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span>
+                <span class="video-duration">8:02</span>
+              </span>
+              <h4 class="video-title" data-i18n="tut.v6">Cara ukur strike &amp; dip lapisan batubara (animasi 3D) — Geology Academy Ep. 01</h4>
+            </a>
+          </li>
+          <li class="video-card">
+            <a class="video-link" href="https://www.youtube.com/watch?v=SnN8e50_NoU" data-video="SnN8e50_NoU"
+              target="_blank" rel="noopener noreferrer">
+              <span class="video-media">
+                <img src="https://i.ytimg.com/vi/SnN8e50_NoU/hqdefault.jpg" srcset="https://i.ytimg.com/vi/SnN8e50_NoU/hqdefault.jpg 480w, https://i.ytimg.com/vi/SnN8e50_NoU/sddefault.jpg 640w"
+                  sizes="(max-width: 640px) 82vw, (max-width: 900px) 46vw, 380px" alt="" loading="lazy" width="480" height="360">
+                <span class="video-play" aria-hidden="true"><svg class="icon"><use href="#i-play" /></svg></span>
+                <span class="video-duration">3:35</span>
+              </span>
+              <h4 class="video-title" data-i18n="tut.v7">5 rumus wajib anak tambang</h4>
+            </a>
+          </li>
+          </ul>
+        </div>
+        <div class="video-more reveal">
+          <a href="https://www.youtube.com/@pitwise-mining-tool/videos" class="btn btn-secondary" target="_blank"
+            rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-youtube" /></svg><span
+              data-i18n="tut.more">Lihat semua di YouTube</span></a>
         </div>
       </div>
     </section>
@@ -697,6 +810,7 @@
             <a href="index.html#features" data-i18n="nav.features">Fitur</a>
             <a href="index.html#pricing" data-i18n="nav.pricing">Harga</a>
             <a href="index.html#demo" data-i18n="nav.demo">Demo</a>
+            <a href="index.html#tutorial" data-i18n="nav.tutorial">Tutorial</a>
             <a href="index.html#download" data-i18n="nav.download">Unduh</a>
             <a href="https://play.google.com/store/apps/details?id=id.web.pitwise" target="_blank" rel="noopener noreferrer">Google Play</a>
             <a href="https://apps.apple.com/id/app/pitwise/id6822797479" target="_blank" rel="noopener noreferrer">App Store</a>
@@ -715,6 +829,8 @@
             <a href="mailto:admin@pitwise.web.id">admin@pitwise.web.id</a>
             <a href="https://www.tiktok.com/@pitwise.app" target="_blank" rel="noopener noreferrer"
               aria-label="TikTok @pitwise.app (buka di tab baru)" data-i18n-attr="aria-label:footer.tiktok">TikTok @pitwise.app</a>
+            <a href="https://www.youtube.com/@pitwise-mining-tool" target="_blank" rel="noopener noreferrer"
+              aria-label="YouTube @pitwise-mining-tool (buka di tab baru)" data-i18n-attr="aria-label:footer.youtube">YouTube @pitwise-mining-tool</a>
           </div>
         </div>
       </div>

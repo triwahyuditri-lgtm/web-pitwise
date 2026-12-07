@@ -10,6 +10,7 @@
     'nav.open': 'Open menu',
     'nav.features': 'Features',
     'nav.preview': 'Screens',
+    'nav.tutorial': 'Tutorials',
     'nav.pricing': 'Pricing',
     'nav.demo': 'Demo',
     'nav.contact': 'Contact',
@@ -22,6 +23,7 @@
     'footer.privacy': 'Privacy Policy',
     'footer.terms': 'Terms of Service',
     'footer.tiktok': 'TikTok @pitwise.app (opens in a new tab)',
+    'footer.youtube': 'YouTube @pitwise-mining-tool (opens in a new tab)',
     'footer.copy': '&copy; 2026 PITWISE. All rights reserved.',
     'footer.tagline': 'Made in Indonesia for Indonesian mines.',
 
@@ -107,6 +109,21 @@
     'f5.text': 'Calculate haul road gradients between two elevation points. Check whether a road segment meets safe grade requirements for loaded and empty trucks.',
     'f6.title': 'Offline-First Architecture',
     'f6.text': 'Every feature runs locally on your device with no internet dependency. Maps, calculations, measurements, and reports all work in areas without cell coverage.',
+
+    // Tutorial videos (the videos themselves are in Indonesian)
+    'tut.eyebrow': 'Video Tutorials',
+    'tut.title': 'Learn PITWISE <span class="accent-text">by video</span>',
+    'tut.sub': 'Short guides from the PITWISE YouTube channel, from importing your first map to printing a GeoPDF layout. The videos are in Indonesian.',
+    'tut.group.app': 'Using the app',
+    'tut.group.mining': 'Mining basics',
+    'tut.v1': 'PitWise tutorial',
+    'tut.v2': 'Import a PDF map + every map tool (plot, measure, GPS)',
+    'tut.v3': 'Open GeoTIFF, drone orthophotos &amp; DEMs (contours, volume, TIF overlay)',
+    'tut.v4': 'Total station data straight onto the map (SDR, RAW, STR, CSV + stakeout)',
+    'tut.v5': 'Print the map as a GeoPDF layout (company header, UTM grid, legend)',
+    'tut.v6': 'Measuring coal seam strike &amp; dip correctly (3D animation) — Geology Academy Ep. 01',
+    'tut.v7': '5 formulas every miner should know',
+    'tut.more': 'See all on YouTube',
 
     // Free vs Premium
     'cmp.eyebrow': 'Plans',

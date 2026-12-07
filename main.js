@@ -279,6 +279,47 @@
     });
   });
 
+  // --- Tutorial videos: the YouTube player loads only when a video is played ---
+  // The card is a plain link to YouTube, so it still works without this script.
+  let playing = null;
+
+  function stopVideo() {
+    if (!playing) return;
+    const { link, box, media, thumb } = playing;
+    media.replaceChildren(...thumb);
+    link.append(...box.childNodes);
+    box.replaceWith(link);
+    playing = null;
+  }
+
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[data-video]');
+    // Ctrl/Cmd/Shift/middle clicks keep their usual meaning (open YouTube in a new tab or window)
+    if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    stopVideo();
+
+    const media = link.querySelector('.video-media');
+    const title = link.querySelector('.video-title');
+    const frame = document.createElement('iframe');
+    frame.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(link.dataset.video)}?autoplay=1&rel=0&playsinline=1`;
+    frame.title = title ? title.textContent.trim() : 'YouTube';
+    frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    frame.allowFullscreen = true;
+    // YouTube refuses to play embeds that arrive without a referrer
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+
+    // Swap the link for a plain box so clicks inside the player are not caught by the link
+    const box = document.createElement('div');
+    box.className = 'video-link is-playing';
+    const thumb = Array.from(media.childNodes);
+    media.replaceChildren(frame);
+    box.append(...link.childNodes);
+    link.replaceWith(box);
+    playing = { link, box, media, thumb };
+    frame.focus();
+  });
+
   // --- Contact form → mailto ---
   const contactForm = document.getElementById('contactForm');
   if (contactForm) {
